@@ -1,0 +1,1 @@
+export function initNewsletter(){document.querySelectorAll('[data-newsletter]').forEach(form=>form.addEventListener('submit',e=>{e.preventDefault();const email=new FormData(form).get('email');localStorage.setItem('stackdiscovery:newsletter',String(email));form.querySelector('[data-status]').textContent='You are on the list. Welcome to Stack Discovery.';}));}

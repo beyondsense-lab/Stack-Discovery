@@ -1,0 +1,21 @@
+{
+  "issues": [
+    {"id":"issue-001","title":"The Modern Launch Stack","summary":"Payments, auth, observability, and deployment tools selected for lean product teams.","date":"2026-07-17","category":"Playbooks","tags":["launch","saas","infra"],"path":"issues/issue-001.md","featured":true}
+  ],
+  "apis": [
+    {"id":"stripe-api","title":"Stripe API","summary":"Payments infrastructure with strong docs, SDKs, and marketplace readiness.","category":"Payments","tags":["payments","billing"],"url":"https://stripe.com/docs/api","score":96},
+    {"id":"resend-api","title":"Resend API","summary":"Developer-first transactional email API for product notifications.","category":"Messaging","tags":["email","notifications"],"url":"https://resend.com/docs","score":91}
+  ],
+  "opensource": [
+    {"id":"supabase","title":"Supabase","summary":"Open-source Postgres platform with auth, storage, edge functions, and realtime.","category":"Backend","tags":["database","auth"],"url":"https://github.com/supabase/supabase","score":94},
+    {"id":"nextjs","title":"Next.js","summary":"React framework for hybrid rendering, routing, and production web apps.","category":"Frontend","tags":["react","framework"],"url":"https://github.com/vercel/next.js","score":93}
+  ],
+  "builds": [
+    {"id":"ai-support-agent","title":"AI Support Agent","summary":"Reference architecture for an AI support workflow with retrieval, escalation, and analytics.","category":"AI","tags":["ai","support","rag"],"path":"builds/ai-support-agent.md"}
+  ],
+  "resources": [
+    {"id":"security-checklist","title":"SaaS Security Launch Checklist","summary":"A practical checklist for auth, secrets, dependencies, backups, and incident readiness.","category":"Security","tags":["security","checklist"],"path":"resources/security-checklist.md"}
+  ],
+  "categories": ["AI","Backend","Frontend","Messaging","Payments","Playbooks","Security"],
+  "tags": ["ai","auth","billing","checklist","database","email","framework","infra","launch","notifications","payments","rag","react","saas","security","support"]
+}

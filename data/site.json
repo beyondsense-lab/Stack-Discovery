@@ -1,0 +1,15 @@
+{
+  "name": "Stack Discovery",
+  "url": "https://stackdiscovery.dev",
+  "description": "A curated intelligence platform for discovering production-ready APIs, open-source projects, build guides, and engineering resources.",
+  "tagline": "Discover the stack behind better products.",
+  "email": "hello@stackdiscovery.dev",
+  "nav": [
+    {"label":"Archive","href":"archive.html"},
+    {"label":"APIs","href":"api.html"},
+    {"label":"Open Source","href":"opensource.html"},
+    {"label":"Builds","href":"build.html"},
+    {"label":"Resources","href":"resource.html"}
+  ],
+  "social": [{"label":"GitHub","href":"https://github.com/stackdiscovery"},{"label":"RSS","href":"rss.xml"}]
+}

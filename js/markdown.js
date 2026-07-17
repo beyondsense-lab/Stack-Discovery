@@ -1,0 +1,2 @@
+const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+export function markdownToHtml(md){return md.split(/\n\n+/).map(block=>{const t=block.trim();if(t.startsWith('# '))return `<h1>${esc(t.slice(2))}</h1>`;if(t.startsWith('## '))return `<h2>${esc(t.slice(3))}</h2>`;if(t.startsWith('- '))return `<ul>${t.split('\n').map(i=>`<li>${esc(i.replace(/^- /,''))}</li>`).join('')}</ul>`;return `<p>${esc(t)}</p>`;}).join('\n');}

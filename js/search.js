@@ -1,0 +1,1 @@
+export function initSearch(){const input=document.querySelector('[data-search]'),cards=[...document.querySelectorAll('[data-card]')];if(!input)return;input.addEventListener('input',()=>{const q=input.value.toLowerCase().trim();cards.forEach(c=>{c.hidden=!c.textContent.toLowerCase().includes(q);});});}
