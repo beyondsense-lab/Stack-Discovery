@@ -1,0 +1,1 @@
+export function enhanceSeo(){const title=document.querySelector('h1')?.textContent;if(title)document.title=`${title} · Stack Discovery`;let m=document.querySelector('meta[name="description"]');if(!m){m=document.createElement('meta');m.name='description';document.head.append(m);}m.content=m.content||'Curated SaaS, API, open-source, and build intelligence for production teams.';}

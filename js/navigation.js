@@ -1,0 +1,1 @@
+export function initNavigation(){const b=document.querySelector('[data-nav-toggle]'),n=document.querySelector('[data-nav]');if(!b||!n)return;b.addEventListener('click',()=>{const open=n.classList.toggle('open');b.setAttribute('aria-expanded',String(open));});}
